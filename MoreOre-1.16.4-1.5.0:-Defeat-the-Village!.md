@@ -6,3 +6,5 @@
 > - New Look
 > - Better animations
 > - Better spawn and interaction
+
+[Back](https://github.com/Silverminer007/MoreOre-1.16/wiki)
