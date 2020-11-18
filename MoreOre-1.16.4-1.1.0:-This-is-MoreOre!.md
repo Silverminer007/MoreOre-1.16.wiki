@@ -1,13 +1,13 @@
 ### Changes in this version
 #### - Blocks
 - [Glow Blue Block](https://github.com/Silverminer007/MoreOre-1.16/wiki/Glow-Blue-Block)
-- Silver Portal Block
-- Lava Sponge
-- Silver Portal Frame Block
-- Beamer
-- Patrol Point
-- Silver Ore
-- Silver Block
+- [Silver Portal Block](https://github.com/Silverminer007/MoreOre-1.16/wiki/Silver-Portal-Block)
+- [Silver Portal Frame Block](https://github.com/Silverminer007/MoreOre-1.16/wiki/Silver-Portal-Frame-Block)
+- [Lava Sponge](https://github.com/Silverminer007/MoreOre-1.16/wiki/Lava-Sponge)
+- [Beamer](https://github.com/Silverminer007/MoreOre-1.16/wiki/Beamer)
+- [Patrol Point](https://github.com/Silverminer007/MoreOre-1.16/wiki/Patrol-Point)
+- [Silver Ore](https://github.com/Silverminer007/MoreOre-1.16/wiki/Silver-Ore)
+- [Silver Block](https://github.com/Silverminer007/MoreOre-1.16/wiki/Silver-Block)
 - Alexandrit Ore
 - Alexandrit Block
 - Rainbow Ore
