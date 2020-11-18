@@ -1,0 +1,1 @@
+The **Silver Block** is a storage block. It's crafted by 9 Silver Ingots
