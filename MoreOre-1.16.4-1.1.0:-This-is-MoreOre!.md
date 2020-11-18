@@ -1,6 +1,6 @@
 ### Changes in this version
 #### - Blocks
-- Glow Blue Block
+- [Glow Blue Block](https://github.com/Silverminer007/MoreOre-1.16/wiki/Glow-Blue-Block)
 - Silver Portal Block
 - Lava Sponge
 - Silver Portal Frame Block
