@@ -1,1 +1,1 @@
-The **lava sponge** works like a normal sponge, except for the fact that it absorbs lava instead of water
+The **Lava Sponge** works like a normal sponge, except for the fact that it absorbs lava instead of water
