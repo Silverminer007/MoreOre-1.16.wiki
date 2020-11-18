@@ -1,0 +1,1 @@
+The **Partol Point** is used to set the patrol point sof the Village Guardian
