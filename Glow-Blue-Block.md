@@ -1,0 +1,1 @@
+The **Glow Blue Block** is an actually unused Glowing Block like Glowstone
