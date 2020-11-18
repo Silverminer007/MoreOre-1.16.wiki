@@ -1,6 +1,5 @@
 ### Changes in this version
 #### - Blocks
-- Glowing Stone
 - Glow Blue Block
 - Silver Portal Block
 - Lava Sponge
@@ -55,7 +54,6 @@
 - Golden Trident
 - Banana / Banana Seeds
 - Letuce / letuce Seeds
-- Emerald Shard (Unused)
 - Fuel (Unused)
 - Village Guardian Spawnegg
 - Squirrel Spawnegg
@@ -78,7 +76,6 @@
 - Nut Bush Plantation
 #### - Tree Decorators
 - Banana
-- Squirrel Nest (Cobel): Planned
 #### - Biomes
 - Silver Tale
 - Golden Mountains
