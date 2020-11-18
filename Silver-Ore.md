@@ -1,0 +1,1 @@
+The **Silver Ore** is an new ore that can be found in the Silver Tale. By smelting it you get a Silver Ingot
